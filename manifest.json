@@ -1,0 +1,8 @@
+{
+  "project_root": ".",
+  "modules": "CC.Bulk",
+  "entry_points": "",
+  "priority": "",
+  "repo_urls": "https://github.com/Conscience-Constellator/Bulk",
+  "notes": "No mains"
+}
